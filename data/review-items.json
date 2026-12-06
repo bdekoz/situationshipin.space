@@ -39421,6 +39421,215 @@
         }
       ],
       "technical_state": "COMMITTED-SOURCE-AND-PUBLISHED-LINKS-VERIFIED"
+    },
+    {
+      "family": "duotone-111-01",
+      "media_kind": "plan",
+      "review_mode": "output",
+      "plan_stage": "PLAN-DRAFT",
+      "review_category": "planning",
+      "human_review_state": "UNREVIEWED",
+      "baseline_state": "NOT-PROMOTED",
+      "added_at": "2026-12-06T16:53:09.950Z",
+      "artifact_id": "duotone-111-script-v2",
+      "title": "Duotone 111 \u2014 cleaned screenplay v2",
+      "description": "The cleaned transcript in recording order. All 1,228 source performances are present. Review the 42 edited utterances or compare the staged cut.",
+      "alt": "The cleaned transcript in recording order. All 1,228 source performances are present. Review the 42 edited utterances or compare the staged cut.",
+      "feedback_round": "screenplay-v2",
+      "generation_class": "screenplay-review",
+      "review_scope": "DUOTONE-111-SCREENPLAY",
+      "generation_state": "SUPERSEDED",
+      "format": "pdf",
+      "primary_link_label": "Open the screenplay PDF",
+      "published_path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.pdf",
+      "source_path": "resources.rizal/duotone-111/20260820_dutotone_111_first.transcript.v2.txt",
+      "sha256": "876f7e569ed7f793c9eb570a461ca08bacc810a59a8556484732b43b056adce8",
+      "source_sha256": "876f7e569ed7f793c9eb570a461ca08bacc810a59a8556484732b43b056adce8",
+      "bytes": 78419,
+      "source_derivation": {
+        "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.txt",
+        "sha256": "621d443d475f6abe62689249f835120bd660908a98113925232bb7343a2fb951",
+        "relation": "Canonical TXT for this edition"
+      },
+      "plan_links": [
+        {
+          "label": "Final Draft FDX",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.fdx"
+        },
+        {
+          "label": "Fountain screenplay",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.fountain"
+        },
+        {
+          "label": "Canonical TXT",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.txt"
+        },
+        {
+          "label": "Revision history and comparison",
+          "path": "review/duotone-111-script-revisions/"
+        },
+        {
+          "label": "Directed v3 revision",
+          "path": "review/duotone-111-script-v3/"
+        },
+        {
+          "label": "Edit ledger",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.provenance.json"
+        }
+      ],
+      "review_assets": [
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.fdx",
+          "sha256": "8693f32c651be52ddf1b344c1a4be96b226a27cf0c7aecac579abfde03acce98",
+          "bytes": 143878
+        },
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.fountain",
+          "sha256": "fd789aa76f154a97cd52ce1e347600421b111505d49177c62a57773bfea8235c",
+          "bytes": 51575
+        },
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.txt",
+          "sha256": "621d443d475f6abe62689249f835120bd660908a98113925232bb7343a2fb951",
+          "bytes": 51575
+        },
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.provenance.json",
+          "sha256": "ffbeb3f7e5633c47e0f91e143f2c9a8cc65803b338a7d2d9839ddfd0dbf5da86",
+          "bytes": 367660
+        }
+      ],
+      "technical_state": "VERIFIED-THREE-FORMAT-SCREENPLAY"
+    },
+    {
+      "family": "duotone-111-01",
+      "media_kind": "plan",
+      "review_mode": "output",
+      "plan_stage": "PLAN-DRAFT",
+      "review_category": "planning",
+      "human_review_state": "UNREVIEWED",
+      "baseline_state": "NOT-PROMOTED",
+      "added_at": "2026-12-06T16:53:09.950Z",
+      "artifact_id": "duotone-111-script-v3",
+      "title": "Duotone 111 \u2014 directed museum screenplay v3",
+      "description": "The directed museum cut. Bon Bon passes Star Girl, returns to her table and asks the first question. She leaves for the caf\u00e9 counter at eight seconds. Review all 1,225 retained performances and the new stage directions.",
+      "alt": "The directed museum cut. Bon Bon passes Star Girl, returns to her table and asks the first question. She leaves for the caf\u00e9 counter at eight seconds. Review all 1,225 retained performances and the new stage directions.",
+      "feedback_round": "screenplay-v3",
+      "generation_class": "screenplay-review",
+      "review_scope": "DUOTONE-111-SCREENPLAY",
+      "generation_state": "CURRENT",
+      "format": "pdf",
+      "primary_link_label": "Open the screenplay PDF",
+      "published_path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.pdf",
+      "source_path": "resources.rizal/duotone-111/20260820_dutotone_111_first.transcript.v3.txt",
+      "sha256": "9dd3af61018213573446ed21b3df9277b83f18f7796fa5210217e8acdc173164",
+      "source_sha256": "9dd3af61018213573446ed21b3df9277b83f18f7796fa5210217e8acdc173164",
+      "bytes": 82670,
+      "source_derivation": {
+        "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.txt",
+        "sha256": "348798f333c58a43fc5e8a52cebb9f928abbd278dca459c28c420fda685a3b2c",
+        "relation": "Canonical TXT for this edition"
+      },
+      "script_parent": {
+        "artifact_id": "duotone-111-script-v2",
+        "canonical_sha256": "621d443d475f6abe62689249f835120bd660908a98113925232bb7343a2fb951"
+      },
+      "plan_links": [
+        {
+          "label": "Final Draft FDX",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.fdx"
+        },
+        {
+          "label": "Fountain screenplay",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.fountain"
+        },
+        {
+          "label": "Canonical TXT",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.txt"
+        },
+        {
+          "label": "Revision history and comparison",
+          "path": "review/duotone-111-script-revisions/"
+        },
+        {
+          "label": "Cleaned v2 parent",
+          "path": "review/duotone-111-script-v2/"
+        },
+        {
+          "label": "Edit ledger",
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.provenance.json"
+        }
+      ],
+      "review_assets": [
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.fdx",
+          "sha256": "922cb432890beebbded68e249660e83b45ffe27a54db871cf9c0172d9ceeeed6",
+          "bytes": 150413
+        },
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.fountain",
+          "sha256": "3c234e1475ffa9c75c4dcc6e508f86db064f8e85e28699c43c607538c4fafd2d",
+          "bytes": 54977
+        },
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.txt",
+          "sha256": "348798f333c58a43fc5e8a52cebb9f928abbd278dca459c28c420fda685a3b2c",
+          "bytes": 54977
+        },
+        {
+          "path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.provenance.json",
+          "sha256": "a4cd852e46d6a7894cb312e109d41c22c3048d16fe097ca80305efad723a6af6",
+          "bytes": 359503
+        }
+      ],
+      "technical_state": "VERIFIED-THREE-FORMAT-SCREENPLAY"
+    },
+    {
+      "family": "duotone-111-01",
+      "media_kind": "plan",
+      "review_mode": "output",
+      "plan_stage": "PLAN-DRAFT",
+      "review_category": "planning",
+      "human_review_state": "UNREVIEWED",
+      "baseline_state": "NOT-PROMOTED",
+      "added_at": "2026-12-06T16:53:09.950Z",
+      "artifact_id": "duotone-111-script-revisions",
+      "title": "Duotone 111 \u2014 screenplay revision history",
+      "description": "Current script, cleaned parent, exact text comparison and how to return edits.",
+      "alt": "Duotone 111 screenplay versions and human review links.",
+      "feedback_round": "workprint-2",
+      "generation_class": "screenplay-review",
+      "review_scope": "DUOTONE-111-SCRIPT-HISTORY",
+      "generation_state": "CURRENT",
+      "format": "markdown",
+      "primary_link_label": "Download the revision record",
+      "published_path": "review/media/duotone-111-01/screenplays/revisions.md",
+      "source_path": "review/media/duotone-111-01/screenplays/revisions.md",
+      "sha256": "b25bfe8522defee6a111ee06d4a0123e7d9ff8d112885455035c09e9815b4c8d",
+      "source_sha256": "b25bfe8522defee6a111ee06d4a0123e7d9ff8d112885455035c09e9815b4c8d",
+      "bytes": 3314,
+      "plan_links": [
+        {
+          "label": "Review the directed v3",
+          "path": "review/duotone-111-script-v3/"
+        },
+        {
+          "label": "Review the cleaned v2",
+          "path": "review/duotone-111-script-v2/"
+        },
+        {
+          "label": "Compare v2 and v3",
+          "path": "review/media/duotone-111-01/screenplays/v2-to-v3.fountain-diff.txt"
+        }
+      ],
+      "review_assets": [
+        {
+          "path": "review/media/duotone-111-01/screenplays/v2-to-v3.fountain-diff.txt",
+          "sha256": "aec9c1245a8848ee7e4c5022cc5ee5b2d8f658d0c89045111a246595ff30bf03",
+          "bytes": 10504
+        }
+      ],
+      "technical_state": "TWO-VERSIONS-LINKED"
     }
   ],
   "portal_build": "izzi-review-2026-08-11.7",

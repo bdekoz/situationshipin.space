@@ -1,0 +1,15 @@
+{
+  "schema_version": "situationship-review-page-1",
+  "review_id": "duotone-111-script-v2",
+  "artifact_id": "duotone-111-script-v2",
+  "style": "house-style",
+  "source_media": null,
+  "proxy": null,
+  "document": {
+    "path": "/review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v2.pdf",
+    "sha256": "876f7e569ed7f793c9eb570a461ca08bacc810a59a8556484732b43b056adce8",
+    "format": "pdf",
+    "plan_stage": "PLAN-DRAFT",
+    "plan_pdf": null
+  }
+}

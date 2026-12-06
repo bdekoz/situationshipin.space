@@ -343,6 +343,12 @@ commit and push the portal repository.
 
 ## Publishing a new plan review
 
+### Duotone 111 screenplay revisions
+
+The [revision record](https://situationshipin.space/review/duotone-111-script-revisions/) links the cleaned v2 and the directed v3. Each has its own review ID, canonical TXT, Final Draft FDX, Fountain, PDF and source ledger. The [edition files](review/media/duotone-111-01/screenplays/) are version-controlled. For a new edit, record the parent TXT hash and publish new numbered files and a new screenplay review ID. Add the comparison and links to the revision record so an earlier review still resolves to the script the reviewer read.
+
+### Vertical production plans
+
 Put a vertical production plan up for review with one approval-gated
 command. Plans are reviewed as documents (markdown, plus an optional
 special-topics PDF), and validation is graduated by plan stage so the first

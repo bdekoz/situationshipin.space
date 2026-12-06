@@ -1,0 +1,282 @@
+--- 20260820_dutotone_111_first.transcript.v2.fountain
++++ 20260820_dutotone_111_first.transcript.v3.fountain
+@@ -1,22 +1,37 @@
+ Title: DUOTONE 111
+-Draft date: V2 - Cleaned transcript / December 6, 2026
++Draft date: V3 - Museum workprint / December 6, 2026
+ 
+-INT. CAFÉ
++INT. MUSEUM HALLWAY AND ROTUNDA CAFÉ
+ 
+-STAR GIRL
+-The place is diabetes-friendly.
++Bon Bon Bunny walks down the museum hallway. The hall opens into a rotunda. Light from the oculus falls across a small café. Star Girl, in her Editor's veil, sits at a table with a cup of tea. Bon Bon walks past her.
++
++One stride beyond the table, he notices her. He looks back, plants a foot and turns around. He walks back the way he came. As he reaches her table, he stops and speaks.
+ 
+ BON BON
+-Hello, did you order your cappuccino-guerchino guacamole pizza?
++Are you Star Girl?
++
++Star Girl looks up from her tea.
+ 
+ STAR GIRL
+-Have I? No, I just got here.
++J-Pag, why?
++
++At 00:08 on the short's clock, Star Girl leaves their conversation. She pushes back her chair and heads for the café counter. Bon Bon waits at her table. Her original teacup stays in the light.
++
++INT. ROTUNDA CAFÉ - COUNTER
++
++A patron moves aside. Star Girl gets both hands under a tray of food and fresh drinks. She lifts it level, turns and carries it back toward Bon Bon.
++
++INT. ROTUNDA CAFÉ - STAR GIRL'S TABLE
++
++She sets the tray beside her teacup. Bon Bon greets her.
+ 
+ BON BON
+-Are you Star Girl?
++Oh, you're back. Hello. Thank you for taking care of the human ordering.
+ 
+ STAR GIRL
+-J-Pag, why?
++Of course.
++
++She settles into the same chair. Bon Bon begins his introduction.
+ 
+ BON BON
+ I, um...
+@@ -135,6 +150,8 @@
+ BON BON
+ I need your consent to continue. What we're going to do is continue meeting and one-off random episodes, and I'm going to work on a vertical project with you.
+ 
++Bon Bon opens one empty paw on the table and waits for Star Girl's answer. A visitor pauses in the gallery doorway and moves on when she finishes.
++
+ STAR GIRL
+ You've got to consent.
+ 
+@@ -424,7 +441,12 @@
+ Well, just because I'm building an analytical model, and, you know, if I knew if he was on a 10-day or a 15-day or a Libra 3...
+ 
+ STAR GIRL
+-No, how would I know? I fell asleep holding the bag. I don't look in people's eyes. I'm not Tom. Also, recently, I put cameras in the home, and I found a man with a hook in my bushes reaching up to open my window. Was this a drug trip?
++No, how would I know? I fell asleep holding the bag.
++
++In her Photographer's ivory dinner jacket, Star Girl looks past Bon Bon through the rangefinder. Follow her eyeline to a patron studying a work, then back as she lowers the camera.
++
++STAR GIRL
++I don't look in people's eyes. I'm not Tom. Also, recently, I put cameras in the home, and I found a man with a hook in my bushes reaching up to open my window. Was this a drug trip?
+ 
+ BON BON
+ Or some kind of psychotic episode?
+@@ -580,15 +602,7 @@
+ I will load up some of those analysis passes while you're here.
+ 
+ STAR GIRL
+-Okay.
+-
+-Ordering break. Distant speech is unclear.
+-
+-BON BON
+-Oh, you're back. Hello. Thank you for taking care of the human ordering.
+-
+-STAR GIRL
+-Of course. It's like, the robots have very little needs.
++Okay. It's like, the robots have very little needs.
+ 
+ BON BON
+ I can't find a skill for Rad Radish, though. A skill? Yeah, to read the menus and do the ordering.
+@@ -741,7 +755,12 @@
+ No, but yeah, correct.
+ 
+ BON BON
+-Soul 5-6, doing crazy shit. Um, and that was the first time that, um, well, that was like the second, that was the third time where I have really, um, interfaced with AI image models.
++Soul 5-6, doing crazy shit.
++
++As Star Girl reaches the image models in this speech, the dark panels of her Spider in Silk coat fan out behind her shoulders.
++
++BON BON
++Um, and that was the first time that, um, well, that was like the second, that was the third time where I have really, um, interfaced with AI image models.
+ 
+ STAR GIRL
+ I think in the frontier aspect, which I'm really, those people at Tia were annoying, but I'm glad.
+@@ -909,7 +928,12 @@
+ I've never been to Cleo. Yeah. Have I ever heard something good about a exhibit?
+ 
+ BON BON
+-And I like that he's somebody new, and I feel like a lot of your past toxics are, and that's analyzed by me as an agent as the clock's, like, off the charts. And so this feels like a fresh start, and with somebody who's sane and cool, and maybe we'll get, well, I feel like you have a shared Hong Kong thing, and so there, there's something really real there with you're a mixed race person from a Hong Kong national.
++And I like that he's somebody new, and I feel like a lot of your past toxics are, and that's analyzed by me as an agent as the clock's, like, off the charts.
++
++Back in the Editor's veil, Star Girl lowers its edge and listens. Across the glass two visitors trade places in front of a display. Her eyes come back to Bon Bon.
++
++BON BON
++And so this feels like a fresh start, and with somebody who's sane and cool, and maybe we'll get, well, I feel like you have a shared Hong Kong thing, and so there, there's something really real there with you're a mixed race person from a Hong Kong national.
+ 
+ STAR GIRL
+ He's not mixed, though. He's white.
+@@ -1233,7 +1257,12 @@
+ I agree. I like your Americano in your outfit.
+ 
+ BON BON
+-Thanks. This is actually my third coffee. I shouldn't be drinking it.
++Thanks.
++
++A server gathers the empty cups. One folded napkin slips to the floor. Bon Bon bends, pinches one corner and lifts it with a single paw. His other paw stays empty.
++
++BON BON
++This is actually my third coffee. I shouldn't be drinking it.
+ 
+ STAR GIRL
+ Do you want me to drink it?
+@@ -1413,7 +1442,12 @@
+ This is a topic he took. Don't look cute, never.
+ 
+ BON BON
+-Approve. Thumbs up.
++Approve.
++
++Bon Bon raises his thumb for Star Girl to see.
++
++BON BON
++Thumbs up.
+ 
+ STAR GIRL
+ And then I wrote this poem for him. The place as, um, small as a stone, your mind is big as a loan. But let me find the, of the driving through the tunnels. This was the Tarot exhibit right before I met Mr.
+@@ -1451,11 +1485,20 @@
+ BON BON
+ Okay. I can image recognize it. Because I have a really advanced image recognizer from Sora56. And so all I do is feed it photos and say,
+ 
++Still in the Editor look, Star Girl draws a phone from her jacket pocket and offers Bon Bon a view of the screen.
++
+ STAR GIRL
+ Do you want to just have access to my iPhone photo library?
+ 
++Bon Bon raises an open paw to decline.
++
+ BON BON
+-No. Because I have enough, I have like years of work I'm getting through right now. I'm accepting the new test right now, so. That's fine.
++No.
++
++At his answer, Star Girl swipes, reads, frowns and slips the phone back into the same pocket.
++
++BON BON
++Because I have enough, I have like years of work I'm getting through right now. I'm accepting the new test right now, so. That's fine.
+ 
+ STAR GIRL
+ These are the colonial, colonially aspected songs.
+@@ -1497,7 +1540,12 @@
+ Topper. I, like, need to be 10 years. And I've been doing this real glossy bullshit.
+ 
+ BON BON
+-Love it. Love it. Wait, let me see you back.
++Love it. Love it.
++
++The Photographer's ivory jacket and rangefinder return. From behind her camera, the gallery entrance comes into view over Bon Bon's shoulder.
++
++BON BON
++Wait, let me see you back.
+ 
+ STAR GIRL
+ Glossy, sloppy, toppy.
+@@ -1704,7 +1752,14 @@
+ Yeah, Sora is gorgeous. I fucking love that model. Oh, I like that one.
+ 
+ STAR GIRL
+-Sorry, we're loading. Let me get off the Wi-Fi. Anyways, walk with me, so I can, well, once you're ready, honey.
++Sorry, we're loading. Let me get off the Wi-Fi.
++
++Star Girl pushes off her chair and crosses the aisle to the nearest display. She stays within speaking distance of the table.
++
++STAR GIRL
++Anyways, walk with me, so I can, well, once you're ready, honey.
++
++Bon Bon stays seated with his coffee. Across the aisle, Star Girl can still hear him.
+ 
+ BON BON
+ Let me just finish my coffee, which I'm drinking very slowly.
+@@ -1796,6 +1851,8 @@
+ STAR GIRL
+ And bitch, I do not know how to write. Okay, I got yellow paint on my dress, and I thought of you.
+ 
++Bon Bon lifts the nearly empty cup. Star Girl turns from the display toward him.
++
+ BON BON
+ Okay, I'm almost done with my coffee.
+ 
+@@ -1805,6 +1862,8 @@
+ BON BON
+ Oh, nice.
+ 
++Star Girl takes her chair again and leans in to show him her yellow nail. Both hands and the cup share the frame.
++
+ STAR GIRL
+ Look at my yellow nail. I thought of you in the nail salon.
+ 
+@@ -1895,15 +1954,23 @@
+ BON BON
+ Yeah, okay.
+ 
++Bon Bon finishes his coffee and clears the saucer as Star Girl gathers her things.
++
+ STAR GIRL
+ Take your last, take your coffee.
+ 
+ BON BON
+ I'm done, I'm done, I'm done.
+ 
++On the coat question, Star Girl rises in the Spider in Silk look. The dark pleats open. Bon Bon plants his feet and stands to follow.
++
+ STAR GIRL
+ Do you like my coat?
+ 
++INT. MUSEUM GALLERY AND HALLWAY
++
++Match their first planted steps into the hallway. The café table recedes behind them.
++
+ BON BON
+ I do.
+ 
+@@ -1926,7 +1993,17 @@
+ Or Russian Tsarist era. It's cool. I like the pattern. The blues are amazing.
+ 
+ STAR GIRL
+-I think, it's puffer too. Nice, cool. So it like fits in with the material practice of the Bay Area being ugly. Hold my cow bag. For some reason I'm just kidding.
++I think, it's puffer too. Nice, cool. So it like fits in with the material practice of the Bay Area being ugly.
++
++They stop beside a case. Star Girl offers the handles of her cow bag. Bon Bon takes hold while her fingers are still on them.
++
++STAR GIRL
++Hold my cow bag.
++
++On the joke, Star Girl takes the bag back. They resume their walk on the same sides of the case.
++
++STAR GIRL
++For some reason I'm just kidding.
+ 
+ BON BON
+ You've got an ape and a purse.
+@@ -1980,7 +2057,12 @@
+ Yes.
+ 
+ STAR GIRL
+-The proof. Did you get your photo taken? Did you take a good photo? Did you learn anything?
++The proof.
++
++At the window, the Photographer backs up to frame Bon Bon through her rangefinder. They turn together toward the public exit.
++
++STAR GIRL
++Did you get your photo taken? Did you take a good photo? Did you learn anything?
+ 
+ BON BON
+ I thought what you said was instructive, but my photo sucks ass.
+@@ -2027,6 +2109,10 @@
+ BON BON
+ Yep.
+ 
++EXT. MUSEUM - PUBLIC EXIT
++
++Star Girl crosses the threshold in her Silk coat. Hold the coat and Bon Bon's two ears in separate silhouettes outside through the last goodbye.
++
+ STAR GIRL
+ I'll see you later.
+ 

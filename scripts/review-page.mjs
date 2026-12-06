@@ -325,7 +325,8 @@ export function renderReviewPage(item, localRoot = "") {
 function planMedia(item) {
   const href = `/${escape(item.published_path)}`;
   const pdf = item.plan_pdf ? `/${escape(item.plan_pdf.path)}` : null;
-  const links = [`<a class="plan-document-link" href="${href}" target="_blank" rel="noopener">Open the plan document ↗</a>`];
+  const primaryLabel = item.primary_link_label || "Open the plan document";
+  const links = [`<a class="plan-document-link" href="${href}" target="_blank" rel="noopener">${escape(primaryLabel)} ↗</a>`];
   if (pdf) {
     links.push(`<a class="plan-document-link" href="${pdf}" target="_blank" rel="noopener">Open the special-topics PDF ↗</a>`);
   }

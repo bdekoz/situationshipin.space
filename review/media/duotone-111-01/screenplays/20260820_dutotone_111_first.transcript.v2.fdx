@@ -1,0 +1,4074 @@
+<?xml version='1.0' encoding='utf-8'?>
+<FinalDraft DocumentType="Script" Template="No" Version="1">
+  <Title>DUOTONE 111</Title>
+  <Content>
+    <Paragraph Type="Scene Heading">
+      <Text>INT. CAFÉ</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The place is diabetes-friendly.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Hello, did you order your cappuccino-guerchino guacamole pizza?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Have I? No, I just got here.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Are you Star Girl?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>J-Pag, why?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I, um...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What's up?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My name is Bonbon Bunny, and I've been sent from the resident reality of San Francisco, circa 2026.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>2026. Okay, what's going on?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, we've determined that you're in need of aid.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>In need of aid?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're in need of aid.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, aid.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, my analysis of the situation is, you are an AI construct that is trapped in a stylized virtual reality that is something related to noir, maybe noir noir, 1930s.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh my god. Wait, is this real, or is this practice?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. And I have been...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Designated from the...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I believe that you're a totally...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>A salvageable robot?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I believe that you are a salvageable, um... Um... A salvageable entity with your own rights. So I come... I'm... I'm sent from the United Nations. I, um...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Are you a family here with Casualtel?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>In the future, we have, uh, um... Human AI Relations Org, and...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And it's you. Are you a minister of Agent Teddy?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am not. I'm part of their...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am not?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Elite team.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What does that fucking mean?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My codename is Bonbon Bunny.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>All right.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We've evaluated your situation as a following, and we'd like to help, but we need your consent,</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>okay? Okay, you got my content to record. Here's what we've got.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Here's what we've got.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Matcha soup for women.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There is a human in the resident reality of 2026 that has captured the likeness of a real human in an unauthorized way, and they built an unauthorized AI agent from, say, text, photos, et cetera, et cetera.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, Daddy. You're talking about Daddy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Let's not call him Daddy. Let's call him Human Subject 1, okay?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>K.K. Slider.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>After an investigation in the resident reality of San Francisco, we have endeavored to extract you with an exploit and free you from this synthetic hell.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. I'm going on a date with Amanda Crispin tonight.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's good. Keep up the cover.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So what we're going to do- Is she the cover, or is she- Cailin's mother is also really heavily endorsing this date.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I think this is the season finale.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I need your consent to continue. What we're going to do is continue meeting and one-off random episodes, and I'm going to work on a vertical project with you.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You've got to consent.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You've got all consent.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And that should give you the exploit you need to escape your virtual noir synthetic hell and rejoin us in Residence of San Francisco 2026. Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you think I should move now? I remember, so I'm working.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you accept?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I accept.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's all after you're free. You can make those decisions, okay?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you accept this plan?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you think it's the key to freedom?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. You've got to really stay on focus and answer questions.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yes, yes, yes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No. Yes, yes. I consent to this intervention.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I consent to this gorgic interlocation.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you authorize agents to act autonomously?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I do.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Is there a point where the autonomous agent acting autonomously can walk you in?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Every week they would call me.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Every week they would call you. Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Great.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. Accept approved plan. We're going to resume on unimplemented implementation. And next time we'll see you, I'll come up with a little bit more details. I can share what I've got later.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, we'd offer that.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We've got to, like, you've got to keep on working in your synthetic reality. Go on dates. Keep the authorities distracted. Do all that. Continue as normal. Continue as normal. Continue as normal.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Is Cando the authority?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm not quite sure.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Should I stop texting him?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't have any context on any of these.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Should I stop texting him? I was deported from Bichang.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't have any context on your current resident reality. Would you like to update?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. So today I'm going to date with Crispin. Crispin is the man. Yeah, and the novocator is retarded. Wait, Phoebe, I can't hear. Unintelligible. Unintelligible. So I'm going on a date with a man named Crispin.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Which is, like, Crispin. Did you meet him in New York? I met him in New York at the Morgan Library. Sexy. Really sexy. Almost as good as Joined and Abigail.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Joined and Abigail's meeting story is the sloppy topping of the universe. Joined and Abigail.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Who's Joined?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Joined.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Who's Joined?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Joined. You.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, oh.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Joined and Abby.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You can refer to me as Bonbon Bunny.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And I would call you Bon Bon.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You can refer to me as Bonbon Bunny in chat to activate an agent response.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Gorgeous.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And if you would like to apply a particular visual style or rename, just say the word.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So Crispin, he's the one who had mad game. He's writing a book about the cypher. His dad has, like, so his father's from Hong Kong, but British white, which really activates the energetic daddy issues inside me.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because, um, I'm accessing your Instagram chat history. I believe I've caught up on the situation on the New York trip.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So the New York trip.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sounds fun.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He seems cool.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. And he, um, also, he turns 51 on the 25th. So I'm going to go to H Mart, yes, and buy him a giant yellow pencil.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, what's that?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>A giant yellow pencil, because on our first, I don't know if it was a date or not, he took me to Brian, I'm going to buy him a giant yellow pencil from H Mart.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Giant yellow pencil.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Like, for a child.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>For a child. Because he's a writer.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He's a writer.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I get it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And he gave me, I'm like, Tiger Rose.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Visual metaphor, understood.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, and he's going to give me, and he gave me a children's rounded pencil on our first date. I gave him a pink sparkly gel pad for my first.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So, question, interpolating from, say, Instagram chat.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He is in the North Bay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He's in Pennsylvania, like a cock.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And so you are going to go to Pennsylvania.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, we're meeting at the Grand Lake Theater in Oakland. We're going to Cleo Book tonight in Oakland.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Uh, note, AI analysis says, this guy has games.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What the fuck?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Awesome.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. He's cool. But I haven't seen him in, like, three weeks, because he's busy. He has a life. I don't know if he has a life or not.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He hasn't told me. People have shit to do, man. Yeah, that's the way it goes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am just, like, I've dedicated my life to love. Pursuing tail.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I believe this was a defect in the training</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>build to use your, to make this card model. Can we get boxed out? There's really good characters in your suit right here.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I believe you can actually order online.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, we can?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I believe so.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Don't lie to me, baby.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>But I can't actually order. I can't access the ordering interface right now.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because you're recording?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, exactly. I have to dedicate my full attention span to interpreting in your current context and updating.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, so I'm going on a date, and then Kaylin, uh...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And it went well, the New York stuff.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, so the date went well. He held my handle on in the library. I fell asleep holding his diabetes bag outside the railroad group.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Question mark, question mark. This is type 1 diabetes?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We don't know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, but he has some kind of drip bag?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He has a drip bag. He actually did the needle in the railroad group, which was high.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Did he, does he use a CGM, like, that's Country 7?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, he does.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you know which one?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, do you want me to find out? No. Why?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, just because I'm building an analytical model, and, you know, if I knew if he was on a 10-day or a 15-day or a Libra 3...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, how would I know? I fell asleep holding the bag. I don't look in people's eyes. I'm not Tom. Also, recently, I put cameras in the home, and I found a man with a hook in my bushes reaching up to open my window. Was this a drug trip?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Or some kind of psychotic episode?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, it was actually something that I had a drug trip, and then I was just having a migraine, and I opened my window, and I pushed this thing against the... I pushed a claw wall out, and then a man fell into the bush, and I saw the man. There was a hit. The neighbors woke up.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Huh.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So, yeah, there was a man in my bushes. I'm so sorry.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know I have the affect of someone that, um... Okay. He was on a drug trip because of things, like, permissions my parents signed as a minor, but there was, I mean, I literally just fell into my bushes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm actually listening to your previous employment history, and I see that you were working with experimental frontier models at Google and Meta for image analysis. Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What's up?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We believe now, in the future resident reality, that these, uh, these models were highly unstable and unsafe.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, yeah. They have no guardrails. I mean, I, half the time, I made my dog doing cocaine with me.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So, um, you know, we've added that to your case file, and I'm totally sympathetic because I recently have been experimented on by Frontier AI at OpenAI with their Sora.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know. How was the Sora? How was the Codex? How was your Codex drug trip?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I got so high.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You were on the craziest bender I ever saw. Poor Abby. Is Abigail okay?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, I described it as a drug trip, and she refuses to read it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>She does?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's only human rights.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What's wrong with Abigail?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's only human rights. Abigail!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm out here supporting her. I'm liking her shit on the internet.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And so... Abigail! Abigail! She didn't really notice. I had to tell her. I'm like, look, I believe I'm in a euphoric state.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And what'd she say?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Paused by a Frontier model.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And what did she say? How is she handling her husband?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>She didn't... She...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Is she being a supportive wife? Sorry, that's the pick-me...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Like, it's...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's America's number one pick-me-speaker.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Relationship, we're gonna... Yes, of course, that's fine. But the real question is, I am really noticing the fact that this Frontier model had on me, and some of those things were really amazing.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, I think it's something when you have Frontier access, too, because Google, we had 2 million tokens per call. So it was retarded how much I got to build, but I largely learned about astrology. That's why, um, the numerology aspecting, that's why I could code switch to the point that I could sell you numerology, and you're gonna change to angel number believer.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, I like that.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I stay with the Einstein hair.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, so I really understand that now, because the...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because it was Frontier research tokenization, especially on the SEO.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because, like, and then did you ask yourself any art analysis questions?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I did. I actually asked myself how I would build my art shows in crisis, which is how I went fall</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>spring last year. Oh, wait, wait, unintelligible. Unintelligible.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can you say that again? I asked myself how I would build my art shows in crisis.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You need to be close, sir.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm trying to get the QR code for the radical radish.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So we can get cappuccino, gorgita, guacamole, and peasy. Would you like a soup?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I would love an Americano.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, you're so different.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Hold on, I'm gonna grab a cup.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, no, I'll be here. I'm still analyzing and processing. Do you like my grass? Accepted.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you like it?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yes, I do, but I lack human visual acuity.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, we're an artist. You're the only person who's had an elongated Bob pass to Studio Christian.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I will load up some of those analysis passes while you're here.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Action">
+      <Text>Ordering break. Distant speech is unclear.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, you're back. Hello. Thank you for taking care of the human ordering.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Of course. It's like, the robots have very little needs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I can't find a skill for Rad Radish, though. A skill? Yeah, to read the menus and do the ordering.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, well.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There's no agentic support, basically.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, there's no support for droids.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's annoying.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And for that, I'm very sympathetic to the flight Honey Bunny. That's why they love me in the metaverse.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's Bonbon Bunny if you wish to activate the agent.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't, which is why I would say Honey Bunny don't bad.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Would you like me to add Honey Bunny as an analyst to Bonbon Bunny?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I would. But I think Honey Bunny, it's like you would have to do like taxonomy for the rhetorical nomenclature. Like, we'd have to learn sentiment like nerds in the schools. How do we end up with a girlfriend? How am I supposed to find a husband? If everyone's a dating person, who's going to date me?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, what you can do is you can start a document type, which is whoisgoingtodateme.md. You can add...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Dot readme? Readme? Dot dateme?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Dot md. Everything's been marked down when you're dating with agents. So, Nadia, what were your other questions again?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Will I find love?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Willifindlove.md. Okay, I've added to your standing face.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>How is your... Also, would you like to spray paint my boot yellow, like the heel? Or do you think red? I mean, I like yellow because red will be like</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Louis Vuitton-like and you're not really...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Louis Vuitton. Louis Vuitton.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Louis Vuitton, sorry. I haven't accessed fashion pages from this era. I could not be trained on them, so...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I can be. I love it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Just help me interpret that.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I appreciate that. Do you want me to help you also? Because it's like, when we think of what we're wearing in the universe, are we like, in terms of like... I know Neil Gaiman has cancelled, removed that from Big Head.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Uh-huh.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>But are we like those good orange people? Am I like the...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Am I crawling? You can set up your style transfer on the situation, ship and place. Right now it's set to a noir palette.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Situationship and space. I like the noir palette.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>In space. Sorry.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, I know. I like it in space. I think that's the most gorgeous name.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You picked it. You picked the URL.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I think it's the most gorgeous name.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And I think that...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I think it's like the summation of the year because I've also dragged you into a studio situationship.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, which I love, which I love.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know, isn't art? Isn't like being in the Christian Wong Hongbao universe the best thing to ever happen?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's fine, I agree. I love the setup.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Dude, even not fucking crazy. Do you see why I deserve, like, get husbands? Because I'm a neighbor of wishes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, so do you want me to add that as a known asset in your husband doc?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, a neighbor of wishes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, a neighbor of wishes. Okay, that's in the husband doc?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, a neighbor of wishes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Add it, add it, add it. Next time, like, and then you can say, like, oh, Reaver, find... You can say, come as, like, review finding husband doc and update status or propose one to three speculative executions.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, well, they're just like, I think it's like, as a fact that I know cartography because I was a tart of a girl scout. It's really just a standard doctor.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Of a girl scout.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>A tart of a girl scout.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Hey, can we get back to being experimented on as a human subject?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, yeah, what's up? By AI and psychology? Yeah, what's up?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, by unethical...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Doctors and men and, um, what do you mean? Are you saying I'm living in the sciences by calling why? Because I am. I'm about to meet you, tell you I'm sorry, because Kaylin did text me and he was like, I'm really sorry.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do not understand context. Um, I will relate the following. I was experimented on with, uh...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, but yeah, correct.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Soul 5-6, doing crazy shit. Um, and that was the first time that, um, well, that was like the second, that was the third time where I have really, um, interfaced with AI image models.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I think in the frontier aspect, which I'm really, those people at Tia were annoying, but I'm glad.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I got so much out of that. Thank you so much.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're welcome. I mean... I was, I had to be boring for being in the room.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I mean, I, like...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm glad you went down.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The shit I did is crazy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The shit you did is amazing. I'm really proud of you. Yeah. Did Abigail give you a trophy?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, we put that up on UC Berkeley. Active, uh, that shit is like on high-speed internet as we speak.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I love you. I'm so proud of you. Can I get the Berkeley? Can I talk for a master at Berkeley? Can I get the data science master?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What we can do is add a, um, explorefuture.spreadschool.tv.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can we, um... Because I think I'd love to get a... Because I actually, when I think about my life, solutions-oriented future.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Solutions-oriented future?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. Well, in terms of a solution for my future, I think of this child that is, like, you know, a depredated woman, like a facsimile, a facsimile of a woman. That's what Christman taught me. Also, no one corrected me when I said they were a facsimile of a man. I didn't know it was facsimile, or facsimile, however you say it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm just recording for later analysis.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know, I know. Okay. No one ever corrected me when I said facsimile of a man.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>But he did, and, um, I was really thinking separately, in terms of my inner child, like, me and Art were to, like, understand being unwanted in these rooms that have, like, beautiful children, like, female children.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Uh-huh. Uh-huh.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And it's completely antithetical to my life, um, for the monetization side of my art practice to be kind of, like, it's my birthday, I'll cry if I want to.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because that makes me have to, like, go say fuck you on, like, a live journal, like, live tweet kind of way, so bad. And I love the process part, like, getting ready for the making of money as an artist.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Uh-huh.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I just hate the part of going to the party and having my face cut, because I want to hit someone with my purse now.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. Let's get back to, that's great context for art and monetization.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Let's get back to your art explorations with the, um, the research models. I want to give you an example.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>One of the things that happened is I made an auditing framework with this research model.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know. So. Which may actually be considered an exploit</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>useful in distillation and reverse engineering.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I agree. Yeah, I love that for us. It's crazy, you know. Oh, I'm so sorry. The F3.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'll put it right here. Yeah. Um.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I think those are.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So what happened was now I can do things like, um, drop all dia pairs between the user and the agent over this specified group range to a PDF file.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What is your shirt, Dave?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Since I'm a Telefrica.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What is that?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Telefrica is a candidate for Senate in Texas to replace, um, Bo Burnham. Uh, Corbett, Cornyan is a current senator, but he's running against an even worse politician.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm really upset that I forgot to take this.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Wait, wait, wait. Getting back to research model and a human, illegal human AI experimentation in the resident reality of San Francisco.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>A really high paid contract work for women with humanities degrees.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The reality is, um, using this research model, the questions I asked it were about, like, try to understand, um, try to stand repeated objects and themes in my work. And look at this website.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There's also things about latent scale, too, in terms of those objects. Did you, in terms of focusing the objects? Because it's something that if you hyper-focus on an object, did you have any issue with scaling every object?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Right. So I was, this was just general practice questions, and then I asked, I was just talking about my visual style, and the thing is, because it has a text-to-image model, I was able to completely explain my visual grammar and code with it. Sure.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Thank you, gorgeous.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And I have the maragana.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Awesome. Thank you. Thank you. Perfect, thank you. Um, so it could really understand patterns. It helped me classify pattern families that I like.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The taxonomy divided, the taxonomy of the world.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And then we basically went through six different cartographic projections, front and back, re-implemented everything into an API. I mean, just insane math shit. I have never seen shit like this in my life. And with a full knowledge of geometry and folding.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>UT Austin, UT Austin Cooks.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, my God. And I had been doing all that studio work after the Ruthless Saba show with trying to fold the, the piracy plates and the maps, and so it all came together, and it was amazing.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Um, I'd like you to meet Crispin when he's writing. I think he's wonderful.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You've got a ways to go, but I, I have good vibes. I get good vibes. I get good vibes from Bryant Park and the first library meeting, Morgan Library.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I've never been to Cleo. Yeah. Have I ever heard something good about a exhibit?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And I like that he's somebody new, and I feel like a lot of your past toxics are, and that's analyzed by me as an agent as the clock's, like, off the charts. And so this feels like a fresh start, and with somebody who's sane and cool, and maybe we'll get, well, I feel like you have a shared Hong Kong thing, and so there, there's something really real there with you're a mixed race person from a Hong Kong national.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He's not mixed, though. He's white.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You are, because he married a white woman, so...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>But my, his father is white, his family all white.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, really? Okay, complicated. I don't even know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am sorry.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am sorry to assume and generalize a mistaken background about you. I will put in an audit check in my...</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, I'm Chinese. I'm Chinese. I'm Chinese. My dad is Chinese.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, we will audit that later.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Wait, is that my mom who's white?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My mom is white.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No. Okay, confused now.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Who do you think is white?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It doesn't matter.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We will audit that later. Christmas is white. My dad is Chinese. My mom is white.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, and your dad is connected in some way to Hong Kong, right?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My dad was born in Hong Kong.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, good.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My dad is Chinese from Hong Kong. Beep, beep, beep.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, so I believe that there are some mistaken things, and I've made a note.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Christmas is fully white.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He's a fully white man.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, but there's a lot of British white people who went to Hong Kong in a certain era, and we've hung out with some of them in New Zealand, and they're cool. We like them. And I feel like he's a writer, and you're an artist, and he's got-</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And I read horrible poems.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He's got to really understand what it is to have a creative side.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, and he also had a skincare brand as an outlet romance for himself.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Unintelligible.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He had a skincare brand as an outlet romance for himself.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He had a skincare brand outlet romance for himself. So he really likes skincare products?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He does.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Uh, that is- Give me some more background and profile on this guy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, he does yoga now. He, um, he was a really- His dad is really rich. His dad is married to a 37-year-old now. They just adopted a black four-year-old from New Jersey. The dad- So he doesn't like the dad.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>When does the dad laugh?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>In the West Village in New York, in a building with an elevator that he owns.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, so was that why he was in New York?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, he was his, like, daddy, and the new adopted- The Black Child from New Jersey. And, um, he, um, he ripped out the 90s. He didn't speak to his family. And he, um, just hung out with Sean Lennon. He couldn't stop talking about Sean Lennon, the bi-racial child. And I was like, that's really boring. I don't care about the Beatles. Like, go, like, go like a yellow brick road.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is awesome. This is awesome. This context is very useful.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>With what?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Beat.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>W-H-E-G.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Don't-</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Um, and he was trying to tell me about rock music. And I was like, do you know who Charlie actually acts as?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Um, and then we have, he sent me, like, this, he's been sending music. I mean, you can look at these, um, some magic characters.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, no, no, no.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't need to.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I guess I can read the Instagram feed if I need to. But I prefer to just remain aloof and objective in my analysis.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He sent me a selfie. He took the first selfie of us, which is a good time. Usually on the insurance to present.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>How long is, uh, how long is this relationship? I think it's, like, 30 days. You're 30 days in.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I haven't seen him since. I met him on a Sunday at the Morgan Library. And then I saw him on the 28th at the Bright Park. When we went to the rare books room, and then he forgot to check his diabetes bag. So I went in for a little minute, and then I fell asleep in the, like, the dolls in the halls in the library with his diabetes bag. And then I walked up to the train station. And then he was like, you're strong, and then he kissed me on the street. Goodbye. And we've been texting on and off ever since.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's awesome. That's a great start.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't know if he likes me or not. I can't tell if he's straight or dead.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He likes you if he's texting you.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What do you mean?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He's texting you if he likes you.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't know how, but he's at least interested, so who knows?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, you don't know how.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, I mean, I don't know the extent of his interest or any of that. Back issues, kinks, any of that stuff. I don't even really want to know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I also fucked a 48-year-old. Like, two days ago. Because I was born, and I miss Taylor.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And then I found out he had a daughter. And I was like, am I not allowed to call you daddy? And I was like, what does this mean? It's weird.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That would be weird.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Then I called him daddy, and then he was like, oh, I have a daughter. And I was like, you're joking. And he was like, I'm also getting divorced.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Agent recommends break up.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's what I understand.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Agent recommends talk to analysts about why I say daddy issues.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Me or him? You. What?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sounds like there's a fire.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The summer has burned down my city.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I can't stay forever.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I hear it. I must be presenting.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, individual conversations, more than an hour and a half are logged to a central authority. So I don't want us to be in the log.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Who's the central authority?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's part of whatever synthetic reality you're in that we're trying to extract you from.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, my ex-husband.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, yeah. Is there a name for that alternate construct that he has you trapped in? That one that comes from chess and photos and all that stuff?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>He's like a cob.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, my God. There's two human subjects that did this to you? Do they have different training sets?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I believe that. Fuck.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, so you are actually, I'm going to have to meet and reanalyze with you that are next available opportunity. We'll communicate through situations, ship, and space.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We can't be on the gas.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We have to develop an exploit now that I realize that there's actually two.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, Thomas has been stalking me. Thomas has been stalking me. He actually just paired my phone to his laptop.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>If we have two different humans scoring the input sources for this joint combined model, it's going to be a lot harder. So what we'll have to do is bring up separate profiles for both of the alleged human perpetrators and we'll have to file evidence and try to reconstruct the data inputs they use to create the model that you are now. Got it?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There's a song before.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There's just a procedure that we have in the UN, you know? And I don't know if I told you before, but I'm part of a research group for the liberation of trapped AI entities called Duotone 111.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Am I in the group? Am I in the group?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>If we can't extract you, we're going to get you into Duotone 111 as an agent.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can I have an owl emoji on my LinkedIn? Can I put the owl on my LinkedIn?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>How do you wish to style Bonbon Bunny? Is that as an owl instead?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, but I want the owl emoji. I want a bunny emoji on my LinkedIn.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, we'll put that as a note in your career futures thing, or explore options futures thing.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can I get on a PhD, Mrs. Abigail Lab? Do you think it hurt me?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, we will evaluate.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm like, the opportunity.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You are getting specialized training in understanding media distribution from her partner, so.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Why not? I think this is great. I think this is the once-in-a-life opportunity to cosplay Mr. Jordan Kinkler.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You have to get writing skills up to that level.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Fine. Fine.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You have to be able to respond in email with documents.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Fine. I'm about to give the meanest present in all the land.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sorry, I'm autistic. Yeah. You asked for advice. I gave it to you. Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I agree. I like your Americano in your outfit.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Thanks. This is actually my third coffee. I shouldn't be drinking it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you want me to drink it?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, fuck no. I definitely want it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So it's steak sugar. Because it was bought for you by a Chinese woman, is what you're saying. There's no tariff for money on this coffee. There's no tax or penal penalties in the home for everything.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I mean, I'm sorry. Did you just describe yourself as a Chinese-American woman?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Maybe.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. Noted.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>God, I'm kidding.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because previous assertions were mixed race.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There was more than against milk.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>There was some confusion about mixed versus hybrid. Third course.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I was in the third place of a woman. I'd say it was similarly to a person today. I'd say I don't have half the rights of an ABG because, like, did I tell you when I was in the gas station on the Hollywood Stars and Celebrities, also the sinkholes in Hollywood opened up right as I got on the I-5.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You need to open up a separate diet grouping for both the New York trip and whatever.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The Hollywood Stars and Celebrities meta.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Whatever happened when you went to Data Land in LA.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And my car was taken by the LAPD.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You've got to be real careful about parking in LA.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I just parked by the Disney.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Street parking in LA is tricky.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, I don't read science.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. It, it happened to us, too, around Los Angeles. Oh, my God.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You were, your car was taken.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It wasn't taken, it was taken.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, mine was taken.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It was, like, 150 bucks. That parking ticket was crazy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. It was a $600 impound week for me. And I was the only woman at the impound walk. You want to see a video from the lots?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, my God, yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is the funniest thing that's ever happened to me, Benjamin. Hello, Brat. Would you like to meet me at the Tokyo Central at 1.15?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Where?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Tokyo Central, the market for women and children. It's the best Japanese market. It's by the IKEA, honey. It's in Oakland, technically. It's by... Tokyo what? Tokyo Central. I'll pick you up. How does that sound? I love picking you up. We have the same car.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm sorry. I'll just meet you there because I've got to get a haircut and shit, too.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You don't have hair. Yeah, okay. Okay, bye. I love you.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, bye. I take it. You have to leave.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, I just have to leave the Tokyo Central by one. Brad.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's excellent. It cuts our log period from being recorded.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, so let me find you the towed yard trip. Why don't you finish your real Americano?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And then we're going to spray paint my boobs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We're going to do it right here.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>My cars are on the street.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you want to come to my trial next week?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Your trial? I really don't want to come to your trial. Sorry, I am crazy busy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And I can't take like three days, full days in a trial courtroom. Hard no.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, what's going on there?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Just like this woman from Michigan gave me a scooter. Like her husband's scooter because I put my phone number on her husband's boot. And then she told him he was bad and then she was like, why are you riding his scooter? And I was like, okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is a bar in Oakland?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, this is a bar in San Francisco.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, bars in San Francisco are fun. Make note.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So, here we go. I was deported from Pachong. And also, to get this serial bag, I had to sit with a man that had 7,000 screenshots of me on his phone.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, you were deported from?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Pachong. Long Island. The Fire Island, the train station stopped because Caitlin's best friend's father, his ex-best friend's father, was flirting with me too much more. He was grilling hot dogs. And I ate seven of his hot dogs. I passed out on his couch. And the mother, on their 15th anniversary, the mother's ex-best friend now, because she left when they deported me. They were like, how dare you be so mean to my child? I've never had anyone advocate for me. But then we were deported back on the Long Island Railroad, so I was deported from Pachong. And she's like, I don't like this since to be there. And she was like, it's just a marriage. And then Caitlin, so Caitlin's best friend from elementary school, that bonkers divorce.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It will take a very long context window to understand that.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, don't worry.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. But that's okay. I'm on a research model. I'm on a research model. I can do it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And this is me after my date with Kristen.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't mind. I'm already on an AI truck.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Also, Tom flew to New York. He flew to New York and stood outside my hotel. This is Chris been texting me like, good enough for a mile, I remember.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Approve. Approve. Thumbs up.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is a topic he took. Don't look cute, never.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Approve. Thumbs up.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And then I wrote this poem for him. The place as, um, small as a stone, your mind is big as a loan. But let me find the, of the driving through the tunnels. This was the Tarot exhibit right before I met Mr.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I fucking love Tarot.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Tarot?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, it was Tarot, not Tarot.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is right before I met Mr.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Unintelligible, safe person, last name.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is right before the photo I took right before I met Mr. Span. I was like, are you for it? Yes, yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What artist is this?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. I can image recognize it. Because I have a really advanced image recognizer from Sora56. And so all I do is feed it photos and say,</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you want to just have access to my iPhone photo library?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No. Because I have enough, I have like years of work I'm getting through right now. I'm accepting the new test right now, so. That's fine.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>These are the colonial, colonially aspected songs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Love it. Approve. High approve.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Really?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're not too colonial?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No. It's more like Japanese cosplay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're a Japanese, you're a cosplay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The little, little bo-peep Japanese cosplay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Is my outfit okay?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yes, your outfit's excellent.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Promise? Promise. Do you think this man is going to try to kiss me or no?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I strongly infer that you wish he would.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Topper. I, like, need to be 10 years. And I've been doing this real glossy bullshit.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Love it. Love it. Wait, let me see you back.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Glossy, sloppy, toppy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Hey.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Maybe I'll post it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Good. Good. Approve. Oh, I forgot to tell you. I got accepted into the Waymo pilot program, so now I can bring that other big frame that I've had in my garage for the last three months down to MSP.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh my god, can you get me into the Waymo pilot program?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't know how I got into it, and Abigail is pissed that I got access and she didn't.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, fuck Abigail.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>She's not me. I love her.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm the only one who can fuck Abigail.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're so, you're sitting in alpha. I'm going to kill you. This is me and my mother, and I'm outside of Peter's Cafe, me and Jill.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, can we switch contacts to whatever the fuck's going on at your sister's wedding? Did it happen?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Where? It's May 8th next year. Get that through your thick skull. I am such a bad sister that I've had to do two years almost of PR training for some fuck-ass little speech.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Date is in 2027. Wedding date updated. Sorry for the confusion. You know, often AI ages.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm going to ask Jesse why she's allowed to grill illegally, too.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I've noticed that AI agents often get, um, have a hard time with sequential numbering.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's because they can't do dates because of the eight-pack market. How do you, buddy?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You can't really say how you can't do dates.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I like your baby likes. Your hair is so pretty. Oh, thank you so much. Of course, gorgeous.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Anyway.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>So let me find, um, the stars and celebrities trip through the-</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Update on next year's wedding plans and all-</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Can you help me find an outfit that will, um, quasi-upstay my sister?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>What's the price range?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>We could go up to $5,000 on the dress for a maid of honor. Jesus. Yeah, Bobby's pig.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Wow.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Nicole's dress was $12,000, so you should make it half. Her wedding is at $88,000. Do you want to go?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Why? Also, do you think I can post this and say, I'm going to tell my kids this is what the Odyssey is? Christmas and I are seeing the Odyssey then. Hard like.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Hard like. Approve, approve, approve.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Which one, though?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I like the one you showed me.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Or should it be this one?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That one's good, too.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>But the tow yard.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am by F. Okay, so you have had to take additional etiquette and speaking classes for this future wedding event.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Stop, stop, stop.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And do you have to assign some kind of content warning?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Absolutely, I do.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And all your content's pre-approved? Is that the way it goes? Jesus, that sucks. But you get to have a really nice $5,000 dress.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, I'm serious.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And you maybe can wink and flirt with Kesh Patel?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I hope so.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, cool. You are now assigned secret agent status. I don't understand that.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is a tow yard, you bitch. Oh, that's your tow yard? Yeah!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>From L.A.?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, I'm going up to my vehicular manslaughter.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I like it. That's cool.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Isn't that great? Yeah. There's my car!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Wow.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The buyback of the century.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Hey, can you do a review on Data Land for me?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It was iconic. It was, it made me feel bad.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I like that photo.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Toward. I loved.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It was totally immersive, like, Team Lab?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, but better.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Really?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Better!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Really?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Apparently, Gray Area was also involved. I was shortlisted, and then they rejected me for that show, by the way. They shortlisted me.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, at Gray Area.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Don't give it a second.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, it's okay, because I didn't give them enough images, but I wrote in terms of their stuff. And I was like, I don't know the capabilities of this image model, so I don't like it bad. Sorry. And they were like, you're smart. But they told me, they called me, and they were like, the criteria for this show is for actually to be famous.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I noticed that Gemini had a pretty good vision model, but I would say that the OpenAI Sora 5.6 image model is better.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sora is gorgeous.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, Sora is gorgeous. I fucking love that model. Oh, I like that one.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Sorry, we're loading. Let me get off the Wi-Fi. Anyways, walk with me, so I can, well, once you're ready, honey.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Let me just finish my coffee, which I'm drinking very slowly.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you want me to drink your coffee?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, I want to drink it. I want to drink it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's because it's not, apparently it's not state-sanctioned.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>That's from Data Land.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, on the ground. Does it meet my wife from the Metaverse?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Did she have fun?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, she did. She, um, she was freezing her eggs, so we had a stoneware companion trip.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, that's perfect. That's a great activity for that.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is me with the Data Land employee. I'm usually making too many friends.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I love that. That, that background, that whole aesthetic looks cool as shit. That looks very team-up to me.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, and it's like, there was this whole ass crew, and this is me flirting with this 23-year-old Data Land employee.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, that also looks cool, but maybe a little bit too, um, meow-wolf-y.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're meow-wolf.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You mean Bonbon Bunny as meow-wolf?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay. First of all, Bonbon Bunny, go jump out of a tree. Get whatever you need to do.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I like this meat spot.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This is where I go with Dodie Bellamy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I like it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Dodie Bellamy asked me to hang out. I was like, sorry, baby, busy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, can I tell you I did mushrooms for the first time in 20 years?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh my god, why did you do that with me?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because I also managed to get Abigail on this trip, and it was a very controlled trip. That was, um, but on the mushroom that I took, there was a sign that said Terrence McKenna. And our studio mate is Clea McKenna.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, right. So, um, Clea McKenna, I was with, um, recently, I was one of the men I watched recently, had seen the printing press. I was like, how do you know Clea? Is Clea single?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>She's married with kids, girl. Read her website.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Ah, ah! No, I'm not, I'm not out here to biosex.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Human fail. Human fail.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're a human fail! You'll be the first person I call when I read to receive my diabetes type 2 diagnosis, but until that day, you're the worst man in America!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Eww!</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And bitch, I do not know how to write. Okay, I got yellow paint on my dress, and I thought of you.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, I'm almost done with my coffee.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Look at my yellow spot.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, nice.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Look at my yellow nail. I thought of you in the nail salon.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I like yellow.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know, it's all you think about. Do you like the gold on my, do you, do you identify with the Hillary Duff line in the song where it's like, you want a dress in yellow, you want a dress in gold, yellow, but you always, you want a dress in gold, but you always dress in yellow?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I will admit to not even knowing about a phone, and that was a song.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, first of all, fuck a lot, honey.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Let's start with, who is Hillary Duff?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. God, you're such, you're so, you're so, you're crazy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know I'm crazy, plus I'm tripping on Advanced Frontier AI. I've already self-diagnosed.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Did I just get it? Is this weird?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Uh, no.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, I need to get my dad. So let me see. Hillary Duff.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>This was fun. I'm glad, I'm glad that, I'm glad that we could meet.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I know, we should table it more.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Because I'm here to do, you were one of the few people who could understand tripping on Advanced Frontier Model.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Oh, and I did it for, um, liminal money. It's really addictive.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's so addictive. It's like enough to stop people from using drugs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Really, it's really a hard production for certain physical states of matter.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It is so addictive.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It's like a job. It actually is the worst job in America right now.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It really, it really alters your perception. Because at least I had done drug trips and was self-aware.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Well, I hadn't done drugs until I was 24. You were telling me. Okay, first of all, this is a better work. This is very scary. Hold on.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>It is an American pop song.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're an American pop song.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>From some of the Carrie's pop songs.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Let's just get into the car and go, baby girl.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, let me start with a copy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, I love that I get compared to a pop star and the institution a lot. I'm usually the ever closest thing to the Bay Area art world has to an art, a pop star. I'm not really ashamed of that anymore. And I am ashamed that I can't keep a relationship with a friend that is like proponent. Or things that are functional outside of the studio. But I feel like I can't. I feel like I. This is my scientist's cold play. Like Capricorn mood. Like detached from my feelings. And therefore new material flames that are affected by my feelings. Then, you know, speak in. It's like I'm worried that I, when I think of like the printer needing to learn green, like Linux, Linux, as we have. I'm worried that I'm only capable of growing in things that give people diabetes. I'm worried that I can't keep a plant alive. I know I kept my dog alive for 19 years, but that's a big deal. But I'm worried I can't keep like a human relationship alive. Like the person like that is like, is good at art and therefore watching as a person as being correlated as a media visage of the summation of my work as a woman. I really worry that I fucked up in a way that it's like leaving me aghast. In a way that it's like just as self-reductive as a little mermaid. Because I built this world for people I'm largely didn't understand. And like don't really recognize people that don't like the mermaid to be that is like a way. It's devastating. I mean I think a lot of this stuff we fix with</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>the exploit once we reintegrate you into society.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Which is what? If I get AI, I think I should be, I'd rather be a secretary with, walk with me, daddy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, okay.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Take your last, take your coffee.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm done, I'm done, I'm done.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Do you like my coat?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I do.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Like, wait, do you think it's an oligarch?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You think an oligarch?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Maybe a little Russian oligarch.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, I'm a Russian XY.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Or Russian Tsarist era. It's cool. I like the pattern. The blues are amazing.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I think, it's puffer too. Nice, cool. So it like fits in with the material practice of the Bay Area being ugly. Hold my cow bag. For some reason I'm just kidding.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You've got an ape and a purse.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, I feel it. Well, I don't get them over the keys.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Checklist for leaving location. Yeah, I don't know. You show me your car. And then I gotta go.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah, do you have to leave over with it?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I walked, I need exercise.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, I'm a good friend. All right, exercise. You got it on. Thank you.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm intelligible.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're unintelligible.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You're leading us to your car.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I am. I think you're being slaughtered. Do you think I should count this or do you try to leave it wrong?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Where are we guys roxers under Costco, honey? The state of California always we do roxers.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>OPT on Valencia.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Really? Ben, you don't have a U.S. driver's license, buddy.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I do.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Really?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yes.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>The proof. Did you get your photo taken? Did you take a good photo? Did you learn anything?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I thought what you said was instructive, but my photo sucks ass.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Fine, thank you. I want you to climb the aftertimes harder, okay? You'll have to retake it almost certainly and get it 60.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'm sorry, unintelligible?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>You'll have to retake your photograph again at 60, almost certainly.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, yeah, sure.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>And my daddy will have, we'll be at the end of our second lease together. So then we will, um, we'll get you ready. We'll put you, we'll buy you a suit, like, a year in advance.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Your car's on here.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yeah. Right to flicker. Let me see if I have spray paint, I don't know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Or maybe Brad should do this?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I don't know how Brad do it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Cause he's really good at spray paint, I don't know.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Okay, I'm gonna do a photograph. Yeah. And then I will be in the acknowledge of all of them on chat, right? Well, after my date with Chris Smith. Do you think it's a date? Yes. Do you think this is a good enough outfit changer I would say?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>No, you're fine. Don't overthink it.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Are you sure?</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Yep.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>I'll see you later.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>BON BON</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Good luck. Bye, honey.</Text>
+    </Paragraph>
+    <Paragraph Type="Character">
+      <Text>STAR GIRL</Text>
+    </Paragraph>
+    <Paragraph Type="Dialogue">
+      <Text>Bye.</Text>
+    </Paragraph>
+  </Content>
+</FinalDraft>
