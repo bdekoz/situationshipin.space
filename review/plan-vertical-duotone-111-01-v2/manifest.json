@@ -1,0 +1,15 @@
+{
+  "schema_version": "situationship-review-page-1",
+  "review_id": "plan-vertical-duotone-111-01-v2",
+  "artifact_id": "plan-vertical-duotone-111-01-v2",
+  "style": "house-style",
+  "source_media": null,
+  "proxy": null,
+  "document": {
+    "path": "/review/media/duotone-111-01/plan-vertical-duotone-111-01-v2.md",
+    "sha256": "de8f38a8895abb5e0c5cca3eadf6bb996168ce1271de514bddb4c07508980e19",
+    "format": "markdown",
+    "plan_stage": "PLAN-DRAFT",
+    "plan_pdf": null
+  }
+}

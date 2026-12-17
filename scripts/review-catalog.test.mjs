@@ -55,13 +55,42 @@ test("audio and direct video previews never load media files into image elements
   assert.equal(context.mediaAffordance({ media_kind: "video", published_path: "review/filmstrip.png" }), null);
 });
 
+test("Current work has one plan per project with matching document filters", () => {
+  const plans = readFileSync(new URL("../plans.html", import.meta.url), "utf8");
+  const section = plans.match(/<section[^>]*aria-labelledby="current-work-title"[^>]*>([\s\S]*?)<\/section>/)[1];
+  const projects = [...section.matchAll(/<article[^>]+id="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)];
+  assert.deepEqual(projects.map(match => match[1]), ["here-lies-trouble", "duotone-111"]);
+  const context = browserLogic();
+  context.fixture = catalog;
+  vm.runInContext(`
+    state.catalog = fixture; state.category = 'planning';
+    elements.searchFilter = {value: ''};
+    elements.classFilter = elements.decisionFilter = {value: 'all'};
+    elements.showArchived = {checked: false};
+  `, context);
+  const current = context.categoryItems();
+  assert.deepEqual(new Set(current.map(context.filterGroup)), new Set(projects.map(match => match[1])));
+  for (const [, project, card] of projects) {
+    const links = [...card.matchAll(/class="project-link" href="review\/([^/]+)\/"/g)];
+    assert.equal(links.length, 1, project);
+    context.project = project;
+    vm.runInContext("elements.familyFilter = {value: project}", context);
+    const documents = context.filteredItems();
+    assert.ok(documents.some(item => item.artifact_id === links[0][1]), project);
+    assert.ok(documents.every(item => context.filterGroup(item) === project));
+  }
+});
+
 test("earlier plans remain available through the archive control", () => {
   const context = browserLogic();
   context.fixture = catalog;
   vm.runInContext("state.catalog = fixture; state.category = 'planning'; elements.showArchived = {checked: false};", context);
   assert.ok(context.categoryItems().every(item => !["STALE", "SUPERSEDED"].includes(item.generation_state)));
+  const archived = ["plan-short-audit-usage-blackout-v1", "plan-vertical-duotone-111-01-v1", "duotone-111-script-v3"];
+  assert.ok(context.categoryItems().every(item => !archived.includes(item.artifact_id)));
   vm.runInContext("elements.showArchived.checked = true", context);
   assert.equal(context.categoryItems().length, catalog.items.filter(item => item.review_category === "planning").length);
+  assert.ok(archived.every(id => context.categoryItems().some(item => item.artifact_id === id)));
 });
 
 test("an exact artifact ID from a review link finds the published audio", () => {

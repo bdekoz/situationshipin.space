@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "portal_build": "izzi-review-2026-08-11.7",
-  "generated_at": "2026-12-06T16:54:10.047Z",
+  "generated_at": "2026-12-17T18:41:05.969Z",
   "portal_repository": "bdekoz/situationshipin.space",
   "portal_source_commit": "219a9b7f0891998c1525c94fa15b43c490b5d79f",
   "izzi_repository": "bdekoz/izzi",
@@ -10,13 +10,13 @@
   "human_review_state": "UNREVIEWED",
   "baseline_state": "NOT-PROMOTED",
   "training_conversion_transfer_state": "NOT-SHARED",
-  "artifact_count": 872,
+  "artifact_count": 873,
   "review_category_counts": {
     "proofs": 57,
     "style_processing": 801,
-    "planning": 14
+    "planning": 15
   },
-  "artifact_payload_bytes": 668003947,
+  "artifact_payload_bytes": 668539282,
   "external_media_count": 1,
   "external_media_bytes": 579286761,
   "provider_staging_bytes": 0,
@@ -48,7 +48,7 @@
   "code_files": [
     {
       "path": "index.html",
-      "sha256": "036debb9e3d27f83da117db28d6fcc28cc35fa1bde304ab5bc666135cfa0625a"
+      "sha256": "e939c6e8df8a318aa1ade665a62f5345d1e91edce7124cc75c75aa421d52589e"
     },
     {
       "path": "location.html",
@@ -64,15 +64,15 @@
     },
     {
       "path": "plans.html",
-      "sha256": "1c07a38c5923bd7d3d20da0c68c2cf7e1c262e701f7d5ea5bd48e22a05c1d77f"
+      "sha256": "585e23aa76c8784a0e4f24b6249f1e57864b9f1fa4924b6c7fcf93db83cf72e3"
     },
     {
       "path": "assets/css/review.css",
-      "sha256": "5e0785dba7c31f234489ee9e4066dcd2934fa694e947fdbebdc082027c5f8c75"
+      "sha256": "70af64be94028e49adfebde8181237da06ca42616e7717c9748e0f57905ed0e3"
     },
     {
       "path": "assets/js/review.js",
-      "sha256": "94e58956823ca992b8c1267e0eadd423dc1b1859e33ab401ec01047adf226486"
+      "sha256": "d522bc0a7d5edb1012b44236b3713c13e86003b3f9788a2ce80f730d06910908"
     },
     {
       "path": "assets/css/hamonshu-crops.css",
@@ -108,7 +108,7 @@
     },
     {
       "path": "scripts/review-catalog.test.mjs",
-      "sha256": "2f4bb3ecec1c6bc9e32b790b4bc39cad34439d1d6c40426e414f7f8f8e8b46e1"
+      "sha256": "3f41955a9ac67a89b98afc3f175d44e16acc17c2bb2b5c6a60ab7aea5846be80"
     },
     {
       "path": "scripts/review-media.mjs",
@@ -140,7 +140,7 @@
     },
     {
       "path": "data/review-items.json",
-      "sha256": "b3b0f89f1ff598a23afd797f09631aad1bacf6acad6b53686b6ff1ebda39e3bb"
+      "sha256": "c655e251eaa1a79865f7cb3fd7d28d05a7712a9dd700a3695c586da574ce50fa"
     },
     {
       "path": "scripts/check-review-site.mjs",
@@ -152,7 +152,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "131b608085150493593911c9a482167d09a5d110b7c862bf5773eafb4e7db4d1"
+      "sha256": "806fa598ef0a63cfbf16d0928f256bdbe88112ca9deee101fe03a81cd74457ef"
     },
     {
       "path": "_config.yml",
@@ -264,7 +264,7 @@
     }
   ],
   "artifact_inventory": "data/review-items.json",
-  "catalog_sha256": "b3b0f89f1ff598a23afd797f09631aad1bacf6acad6b53686b6ff1ebda39e3bb",
+  "catalog_sha256": "c655e251eaa1a79865f7cb3fd7d28d05a7712a9dd700a3695c586da574ce50fa",
   "notes": [
     "The catalog binds every published derivative to an Izzi source path and SHA-256.",
     "Active provider inputs require archive receipts, owner/job attribution and expiry; their bytes count against the same payload budget.",

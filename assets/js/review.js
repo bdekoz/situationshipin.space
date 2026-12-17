@@ -98,13 +98,17 @@ function cacheElements() {
 }
 
 function bindGlobalEvents() {
-  elements.filterForm.addEventListener("input", () => {
+  elements.filterForm.addEventListener("input", (event) => {
+    if (event.target === elements.showArchived && state.catalog) {
+      populateFilters(true);
+    }
     state.page = 1;
     renderCatalog();
   });
   elements.filterForm.addEventListener("reset", () => {
     window.setTimeout(() => {
       document.body.classList.remove("compact-view");
+      if (elements.showArchived && state.catalog) populateFilters();
       state.page = 1;
       renderCatalog();
     }, 0);
@@ -308,11 +312,24 @@ function normalizeFeedback(candidate) {
   return normalized;
 }
 
-function populateFilters() {
-  resetOptions(elements.familyFilter, "All families");
-  resetOptions(elements.classFilter, "All classes");
-  addOptions(elements.familyFilter, uniqueValues("family", categoryItems()));
-  addOptions(elements.classFilter, uniqueValues("generation_class", categoryItems()));
+function filterGroup(item) {
+  return state.category === "planning" ? item.project || item.family : item.family;
+}
+
+function populateFilters(keepSelection = false) {
+  const items = categoryItems();
+  const planning = state.category === "planning";
+  const filters = [
+    [elements.familyFilter, planning ? "All projects" : "All families", items.map(filterGroup)],
+    [elements.classFilter, planning ? "All types" : "All classes", items.map(item => item.generation_class)]
+  ];
+  for (const [select, label, values] of filters) {
+    const previous = select.value;
+    resetOptions(select, label);
+    const choices = [...new Set(values.filter(Boolean))].sort();
+    addOptions(select, choices);
+    if (keepSelection && choices.includes(previous)) select.value = previous;
+  }
 }
 
 function resetOptions(select, label) {
@@ -322,17 +339,17 @@ function resetOptions(select, label) {
   select.replaceChildren(option);
 }
 
+function isArchived(item) {
+  return item.archived || item.generation_state === "STALE" || item.generation_state === "SUPERSEDED";
+}
+
 function categoryItems() {
   return state.catalog.items.filter((item) =>
     item.review_category === state.category
     && !(["proofs", "planning"].includes(state.category)
-      && (item.generation_state === "STALE" || item.generation_state === "SUPERSEDED")
+      && isArchived(item)
       && !elements.showArchived?.checked)
   );
-}
-
-function uniqueValues(key, items = state.catalog.items) {
-  return [...new Set(items.map((item) => item[key]).filter(Boolean))].sort();
 }
 
 function addOptions(select, values) {
@@ -345,12 +362,14 @@ function addOptions(select, values) {
 }
 
 function updateMetrics() {
-  elements.metricBytes.textContent = formatBytes(
-    state.catalog.items.reduce(
-      (sum, item) => sum + item.bytes + (item.frames || []).reduce((frameSum, frame) => frameSum + frame.bytes, 0),
-      0
-    )
-  );
+  if (elements.metricBytes) {
+    elements.metricBytes.textContent = formatBytes(
+      state.catalog.items.reduce(
+        (sum, item) => sum + item.bytes + (item.frames || []).reduce((frameSum, frame) => frameSum + frame.bytes, 0),
+        0
+      )
+    );
+  }
   updateFeedbackSummary();
 }
 
@@ -385,9 +404,9 @@ function setCategory(category) {
     if (elements.resultsEyebrow) {
       elements.resultsEyebrow.textContent = "";
     }
-    elements.resultsTitle.textContent = "Plan review";
+    elements.resultsTitle.textContent = "Project documents";
     elements.resultsDescription.textContent =
-      "Review current plans and production records. Include earlier plans to inspect superseded material.";
+      "Select a document to read it or leave feedback. Include the archive to see earlier plans and scripts.";
   } else {
     if (elements.resultsEyebrow) {
       elements.resultsEyebrow.textContent = "";
@@ -419,7 +438,7 @@ function renderCatalog() {
   const noun = state.category === "style-processing"
     ? "references"
     : state.category === "planning"
-      ? "plans"
+      ? "documents"
       : "proofs";
   elements.resultCount.textContent = items.length === categoryTotal
     ? `Showing ${shownStart}–${shownEnd} of ${items.length} ${noun}`
@@ -455,10 +474,10 @@ function filteredItems() {
       const currentDecision = review && review.decision ? review.decision : "UNREVIEWED";
       const haystack = [
         item.artifact_id, item.title, item.description, item.media_kind, item.family, item.generation_class,
-        item.feedback_round, item.source_group, item.source_path
+        item.feedback_round, item.source_group, item.source_path, item.project
       ].join(" ").toLowerCase();
       return (!search || haystack.includes(search))
-        && (family === "all" || item.family === family)
+        && (family === "all" || filterGroup(item) === family)
         && (generationClass === "all" || item.generation_class === generationClass)
         && (decision === "all" || currentDecision === decision);
     })
@@ -468,7 +487,7 @@ function filteredItems() {
 }
 
 function mediaAffordance(item) {
-  if (item.media_kind === "plan") return { label: "plan", action: "Open plan review" };
+  if (item.media_kind === "plan") return { label: "document", action: "Open document" };
   if (item.media_kind === "index") return { label: "index", action: "Open review index" };
   if (item.media_kind === "audio" || /\.mp3$/i.test(item.published_path)) {
     return { label: "audio", action: "Listen to audio review" };
@@ -559,17 +578,21 @@ function renderCard(item) {
     });
   }
 
-  // On the proofs page the family name is already carried by the card
-  // title, so the kicker starts at the generation class instead of
-  // repeating the family prefix ("Izzi Generation 20260814 · …").
+  // Proof and plan titles already name the project. Date planning records
+  // so earlier editions can be distinguished without opening each one.
   const kickerParts = [];
-  if (state.category !== "proofs") {
+  if (state.category === "style-processing") {
     kickerParts.push(humanize(item.family));
   }
   if (item.source_group) {
     kickerParts.push(humanize(item.source_group));
   }
-  kickerParts.push(humanize(item.generation_class), item.feedback_round);
+  if (state.category === "planning") {
+    if (isArchived(item)) kickerParts.push("Archive");
+    kickerParts.push(item.added_at?.slice(0, 10));
+  } else {
+    kickerParts.push(humanize(item.generation_class), item.feedback_round);
+  }
   card.querySelector(".artifact-kicker").textContent =
     kickerParts.filter(Boolean).join(" · ");
   card.querySelector(".artifact-title").textContent = item.title;
@@ -608,7 +631,7 @@ function renderCard(item) {
     addMetadata(metadata, "Dimensions", `${item.width} × ${item.height}`);
   }
   addMetadata(metadata, "File size", `${formatBytes(item.bytes)} (${item.bytes.toLocaleString()} bytes)`);
-  addMetadata(metadata, "Source commit", state.catalog.source_commit);
+  addMetadata(metadata, "Source commit", item.source_commit || state.catalog.source_commit);
   if (item.generation_commit) {
     addMetadata(metadata, "Generation commit", item.generation_commit);
   }
@@ -648,7 +671,7 @@ function renderCard(item) {
   card.querySelector(".decision-fieldset legend").textContent = item.review_mode === "aesthetic"
     ? "Aesthetic evidence decision"
     : item.media_kind === "plan"
-      ? "Plan decision"
+      ? "Document decision"
       : item.media_kind === "index"
         ? "Index decision"
       : "Clip or proof decision";
@@ -939,7 +962,7 @@ function updateFeedbackSummary() {
     );
   }
   const feedbackNoun = state.category === "planning"
-    ? "plan"
+    ? "document"
     : state.category === "style-processing"
       ? "reference"
       : "proof";

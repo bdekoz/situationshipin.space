@@ -40,8 +40,12 @@ alone does not establish that the browser can render a new media type.
 
 Use the homepage to choose a review surface. Featured workflow diagrams and
 the published Here Lies Trouble video are on Proofs. Plans leads with the
-current production status and preserves earlier records through its archive
-control. The navigation on each main surface returns to Home or another view.
+two project plans, Here Lies Trouble and Duotone 111. Supporting documents
+appear below the projects. The Project filter groups records by `project`
+and falls back to `family`. Use `archived: true` to move an inactive project’s
+records into the archive without changing their production status.
+The archive also includes stale and superseded editions.
+The navigation on each main surface returns to Home or another view.
 Project proposals prepare an issue for human triage; there is no automatic
 issue-to-production workflow in this repository.
 
@@ -343,7 +347,12 @@ commit and push the portal repository.
 
 ## Publishing a new plan review
 
-### Duotone 111 screenplay revisions
+### Duotone 111
+
+The [Workprint 3 edit plan](review/plan-vertical-duotone-111-01-v2/)
+covers the selected waiting take and the proposed café wall relief. The
+film uses the v5 dialogue. The screenplay reviews below preserve the
+earlier editions and their feedback.
 
 The [revision record](https://situationshipin.space/review/duotone-111-script-revisions/) links the cleaned v2 and the directed v3. Each has its own review ID, canonical TXT, Final Draft FDX, Fountain, PDF and source ledger. The [edition files](review/media/duotone-111-01/screenplays/) are version-controlled. For a new edit, record the parent TXT hash and publish new numbered files and a new screenplay review ID. Add the comparison and links to the revision record so an earlier review still resolves to the script the reviewer read.
 

@@ -1115,6 +1115,80 @@ dialog::backdrop {
   }
 }
 
+/* Plans have one entry per project. Supporting documents follow the plans. */
+body[data-review-category="planning"] main > section {
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+}
+
+.current-work h1,
+.review-page:has(.plan-document-body) .review-hero h1 {
+  max-width: none;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.plan-document-body h1 {
+  max-width: none;
+  letter-spacing: normal;
+}
+
+.review-media p:has(.plan-document-link) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.project-plan {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+  background: var(--panel);
+  border: 1px solid var(--line-soft);
+  border-top: 0.3rem solid var(--pink);
+}
+
+.project-plan + .project-plan {
+  border-top-color: var(--signal);
+}
+
+.project-plan h2 {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+.project-stage {
+  margin: 0.5rem 0 0;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.project-link {
+  margin-top: auto;
+  padding-block: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.project-links,
+.document-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.92rem;
+}
+
+.project-links {
+  width: 100%;
+  padding: 0.9rem 0 0;
+  margin: 0.6rem 0 0;
+  list-style: none;
+  border-top: 1px solid var(--line-soft);
+}
+
+.document-status {
+  justify-content: space-between;
+  margin: 1.5rem 0 1rem;
+}
+
 .plan-affordance {
   display: inline-grid;
   place-items: center;

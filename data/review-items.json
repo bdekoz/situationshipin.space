@@ -6797,7 +6797,8 @@
           "path": "review/media/here-lies-trouble-stage-4-20261026/screenplay-provenance.json"
         }
       ],
-      "technical_state": "191-TURNS-PRESERVED-FORMAT-ONLY"
+      "technical_state": "191-TURNS-PRESERVED-FORMAT-ONLY",
+      "project": "here-lies-trouble"
     },
     {
       "family": "here-lies-trouble",
@@ -6834,7 +6835,8 @@
           "path": "review/media/here-lies-trouble-stage-4-20261026/20261026.here_lies_trouble_format_fit.md"
         }
       ],
-      "technical_state": "FULL-DOCUMENT-RENDERED"
+      "technical_state": "FULL-DOCUMENT-RENDERED",
+      "project": "here-lies-trouble"
     },
     {
       "family": "here-lies-trouble",
@@ -6871,7 +6873,8 @@
           "path": "review/media/here-lies-trouble-stage-4-20261026/20261026.here_lies_trouble_stage_4_production_breakdown.md"
         }
       ],
-      "technical_state": "FULL-DOCUMENT-RENDERED"
+      "technical_state": "FULL-DOCUMENT-RENDERED",
+      "project": "here-lies-trouble"
     },
     {
       "family": "here-lies-trouble",
@@ -6908,7 +6911,8 @@
           "path": "review/media/here-lies-trouble-stage-4-20261026/20261026.here_lies_trouble_stage_4_production_details.md"
         }
       ],
-      "technical_state": "FULL-DOCUMENT-RENDERED"
+      "technical_state": "FULL-DOCUMENT-RENDERED",
+      "project": "here-lies-trouble"
     },
     {
       "artifact_id": "hamonshu-v2-book3",
@@ -26247,7 +26251,9 @@
       "human_review_state": "UNREVIEWED",
       "baseline_state": "NOT-PROMOTED",
       "review_category": "planning",
-      "added_at": "2026-08-21T13:43:38.127Z"
+      "added_at": "2026-08-21T13:43:38.127Z",
+      "project": "duotone-111",
+      "generation_state": "SUPERSEDED"
     },
     {
       "artifact_id": "here-lies-trouble-production-fit-20260820",
@@ -26287,7 +26293,8 @@
       "human_review_state": "UNREVIEWED",
       "baseline_state": "NOT-PROMOTED",
       "review_category": "planning",
-      "added_at": "2026-08-21T04:36:02.236Z"
+      "added_at": "2026-08-21T04:36:02.236Z",
+      "project": "here-lies-trouble"
     },
     {
       "artifact_id": "here-lies-trouble-canonical-source-transcript",
@@ -26311,7 +26318,8 @@
       "human_review_state": "UNREVIEWED",
       "baseline_state": "NOT-PROMOTED",
       "review_category": "planning",
-      "added_at": "2026-08-21T03:42:56.808Z"
+      "added_at": "2026-08-21T03:42:56.808Z",
+      "project": "here-lies-trouble"
     },
     {
       "artifact_id": "here-lies-trouble-production-fit",
@@ -26351,7 +26359,8 @@
       "baseline_state": "NOT-PROMOTED",
       "review_category": "planning",
       "added_at": "2026-08-21T01:59:20.630Z",
-      "generation_state": "STALE"
+      "generation_state": "STALE",
+      "project": "here-lies-trouble"
     },
     {
       "artifact_id": "izzi-generation-20260818",
@@ -26467,7 +26476,8 @@
       "human_review_state": "UNREVIEWED",
       "baseline_state": "NOT-PROMOTED",
       "review_category": "planning",
-      "added_at": "2026-08-19T03:32:05.709Z"
+      "added_at": "2026-08-19T03:32:05.709Z",
+      "archived": true
     },
     {
       "artifact_id": "izzi-generation-20260814",
@@ -39380,7 +39390,8 @@
           "path": "review/here-lies-trouble-local-full-20261117/"
         }
       ],
-      "technical_state": "COMMITTED-SOURCE-AND-PUBLISHED-LINKS-VERIFIED"
+      "technical_state": "COMMITTED-SOURCE-AND-PUBLISHED-LINKS-VERIFIED",
+      "project": "here-lies-trouble"
     },
     {
       "review_mode": "output",
@@ -39420,7 +39431,8 @@
           "path": "review/here-lies-trouble-local-full-20261117/"
         }
       ],
-      "technical_state": "COMMITTED-SOURCE-AND-PUBLISHED-LINKS-VERIFIED"
+      "technical_state": "COMMITTED-SOURCE-AND-PUBLISHED-LINKS-VERIFIED",
+      "project": "here-lies-trouble"
     },
     {
       "family": "duotone-111-01",
@@ -39499,7 +39511,8 @@
           "bytes": 367660
         }
       ],
-      "technical_state": "VERIFIED-THREE-FORMAT-SCREENPLAY"
+      "technical_state": "VERIFIED-THREE-FORMAT-SCREENPLAY",
+      "project": "duotone-111"
     },
     {
       "family": "duotone-111-01",
@@ -39517,7 +39530,7 @@
       "feedback_round": "screenplay-v3",
       "generation_class": "screenplay-review",
       "review_scope": "DUOTONE-111-SCREENPLAY",
-      "generation_state": "CURRENT",
+      "generation_state": "SUPERSEDED",
       "format": "pdf",
       "primary_link_label": "Open the screenplay PDF",
       "published_path": "review/media/duotone-111-01/screenplays/20260820_dutotone_111_first.transcript.v3.pdf",
@@ -39582,7 +39595,8 @@
           "bytes": 359503
         }
       ],
-      "technical_state": "VERIFIED-THREE-FORMAT-SCREENPLAY"
+      "technical_state": "VERIFIED-THREE-FORMAT-SCREENPLAY",
+      "project": "duotone-111"
     },
     {
       "family": "duotone-111-01",
@@ -39595,7 +39609,7 @@
       "added_at": "2026-12-06T16:53:09.950Z",
       "artifact_id": "duotone-111-script-revisions",
       "title": "Duotone 111 \u2014 screenplay revision history",
-      "description": "Current script, cleaned parent, exact text comparison and how to return edits.",
+      "description": "December 6 archive. This record compares the cleaned v2 transcript and the first directed screenplay, v3. Workprint 3 uses the later v5 dialogue.",
       "alt": "Duotone 111 screenplay versions and human review links.",
       "feedback_round": "workprint-2",
       "generation_class": "screenplay-review",
@@ -39609,6 +39623,10 @@
       "source_sha256": "b25bfe8522defee6a111ee06d4a0123e7d9ff8d112885455035c09e9815b4c8d",
       "bytes": 3314,
       "plan_links": [
+        {
+          "label": "Current Workprint 3 edit plan",
+          "path": "review/plan-vertical-duotone-111-01-v2/"
+        },
         {
           "label": "Review the directed v3",
           "path": "review/duotone-111-script-v3/"
@@ -39629,7 +39647,65 @@
           "bytes": 10504
         }
       ],
-      "technical_state": "TWO-VERSIONS-LINKED"
+      "technical_state": "TWO-VERSIONS-LINKED",
+      "project": "duotone-111"
+    },
+    {
+      "artifact_id": "plan-vertical-duotone-111-01-v2",
+      "title": "Duotone 111 \u2014 Workprint 3 edit plan",
+      "description": "Check the timing of Star Girl\u2019s glance as Bon Bon returns and consider a new relief for the caf\u00e9 wall.",
+      "alt": "Check the timing of Star Girl\u2019s glance as Bon Bon returns and consider a new relief for the caf\u00e9 wall.",
+      "family": "duotone-111-01",
+      "generation_class": "plan-vertical",
+      "product_type": "vertical-project",
+      "feedback_round": "plan-v2",
+      "media_kind": "plan",
+      "review_scope": "PLAN-VERTICAL-REVIEW",
+      "review_mode": "output",
+      "source_path": "docs/development/projects/duotone-111-01-m337-cu73/plan-draft-v2.md",
+      "source_sha256": "de8f38a8895abb5e0c5cca3eadf6bb996168ce1271de514bddb4c07508980e19",
+      "published_path": "review/media/duotone-111-01/plan-vertical-duotone-111-01-v2.md",
+      "sha256": "de8f38a8895abb5e0c5cca3eadf6bb996168ce1271de514bddb4c07508980e19",
+      "bytes": 2758,
+      "format": "markdown",
+      "plan_stage": "PLAN-DRAFT",
+      "plan_pdf": null,
+      "plan_contract": {
+        "schema_version": "izzi-plan-vertical-contract-v1",
+        "stage": "PLAN-DRAFT",
+        "required_content": {
+          "template": false,
+          "segments": false,
+          "estimates": false,
+          "pilot_options": false,
+          "gates": false,
+          "orchestration": false
+        },
+        "validated_at": "2026-12-17T18:39:36.911Z"
+      },
+      "technical_state": "PLAN-DRAFT-PUBLISHED",
+      "human_review_state": "UNREVIEWED",
+      "baseline_state": "NOT-PROMOTED",
+      "review_category": "planning",
+      "added_at": "2026-12-17T18:39:36.926Z",
+      "generation_state": "CURRENT",
+      "plan_links": [
+        {
+          "label": "Compare the caf\u00e9 wall studies",
+          "path": "review/media/duotone-111-01/museum-comparison.jpg"
+        }
+      ],
+      "review_assets": [
+        {
+          "path": "review/media/duotone-111-01/museum-comparison.jpg",
+          "sha256": "53d663ed39383ccbb255cd98eafa041d2b6a69830d4bfce250907410e470cfac",
+          "bytes": 532577,
+          "width": 1650,
+          "height": 1742
+        }
+      ],
+      "project": "duotone-111",
+      "source_commit": "86d93e29d34829beb07b08b37295fafeff705fb6"
     }
   ],
   "portal_build": "izzi-review-2026-08-11.7",
